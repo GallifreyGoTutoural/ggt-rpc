@@ -3,7 +3,7 @@
 
 ggt-rpc is an RPC framework implemented from scratch based on the official standard library net/rpc of Go language, and adds features such as protocol exchange, registration center, service discovery, load balancing, and timeout processing on this basis.
 
-The "ggt" in the project name stands for "Gallifrey's GoTutorial
+The "ggt" in the project name stands for "Gallifrey's GoTutorial."
 
 The main reference source of the project is the blog of Geek Tutu: [7 days to implement RPC framework GeeRPC from scratch with Go](https://geektutu.com/post/geerpc.html). If you want to learn more about program design details and considerations, please refer to the original blog.
 
